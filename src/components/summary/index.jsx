@@ -1,3 +1,4 @@
+import React from "react";
 import { Box, Flex, Heading, Text } from "@chakra-ui/react";
 import TransactionForm from "../add-transaction";
 import TransactionChartSummary from "../chart";

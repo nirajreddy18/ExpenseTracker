@@ -1,3 +1,4 @@
+import React from "react";
 import { Box, Flex, Heading, Text } from "@chakra-ui/react";
 
 export default function ExpenseView({ type, data }) {
